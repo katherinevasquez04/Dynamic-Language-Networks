@@ -5,7 +5,7 @@ Authors: Katherine Vasquez, Saeed Rahmani, Samra Iftikhar, Jennifer Moliterno, T
 
 About
 
-This repository contains supplementary code accompanying the manuscript, including MATLAB scripts for statistical analyses and figure generation, Circos configuration files, a Python visualization script, and aggregate visualization inputs.
+This repository contains supplementary materials accompanying the manuscript, including MATLAB scripts for statistical analyses and figure generation, Circos configuration files, a Python visualization script, aggregate visualization inputs, and Supplementary Tables S1–S3 in Excel (.xlsx) format.
 
 Detailed software requirements and execution instructions are provided in the accompanying README files.
 
